@@ -1,8 +1,5 @@
-
-
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Salut+%F0%9F%91%8B+Je+suis+Modeste+Lor%C3%A8ne;D%C3%A9veloppeuse+Full-Stack+passionn%C3%A9e;Experte+Java+%26+Spring+Boot;Architecte+de+solutions+innovantes" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Salut+%F0%9F%91%8B+Je+suis+Modeste+Lor%C3%A8ne;Master+en+G%C3%A9nie+Logiciel+%7C+Universit%C3%A9+de+Yaound%C3%A9+I;Chercheuse+en+Test+Logiciel+%26+Microservices;Java+%7C+Spring+Boot+%7C+IA+appliqu%C3%A9e+au+test" alt="Typing Animation" />
 </div>
 
 <div align="center">
@@ -13,32 +10,54 @@
 
 ## 🚀 À propos de moi
 
+```java
+public class ModesteLorene extends Researcher {
+    
+    private String nom        = "Nikoum Modeste Lorène";
+    private String role       = "Étudiante Master · Génie Logiciel & Systèmes d'Information";
+    private String universite = "Université de Yaoundé I 🇨🇲";
+    private String these      = "MetaBP-RTS : Test de régression boîte-noire pour microservices";
+    private String directrice = "Prof. Djam Kimbi Xaveria Youh";
 
-public class ModesteLorene extends Developer {
-    
-    private String nom = "Modeste Lorène NIKOUM";
-    private String role = "Développeuse Full-Stack Senior";
-    private String[] specialisation = {"Java Expert", "Spring Boot", "Microservices"};
-    private String localisation = "Yaoundé, Cameroun 🇨🇲";
-    private int experience = 3;
-    private String[] passion = {"Clean Code", "Architecture", "Innovation"};
-    
+    private String[] approche = {
+        "Belief Propagation (analyse d'impact probabiliste)",
+        "PSO / BPSO (sélection de tests)",
+        "Metamorphic Testing (validation sans oracle)"
+    };
+
+    private String[] passion  = {"Software Testing", "Recherche", "Microservices", "Clean Code"};
+
     @Override
     public String getObjectif2025() {
-        return "Contribuer à des projets open-source Java impactants";
+        return "Décrocher un PhD en test logiciel 🎯 — Luxembourg · France · Suisse · Allemagne · Chine";
     }
-    
+
     @Override
     public String getFunFact() {
-        return "J'adore transformer des idées complexes en code Java élégant ✨";
+        return "Je conçois des algorithmes pour tester ce que les humains ne peuvent plus tester seuls ✨";
     }
 }
+```
 
 ---
 
-##  Stack Technique
+## 🔬 Thèse de Master — MetaBP-RTS
 
-### ☕ Expertise Java
+> **Approche hybride pour le test de régression boîte-noire dans les architectures microservices**
+
+| Composante | Technique | Rôle |
+|:-----------|:----------|:-----|
+| 📡 **MetaBP** | Belief Propagation | Analyse d'impact probabiliste entre services |
+| 🐝 **PSO / BPSO** | Particle Swarm Optimization | Sélection et priorisation des cas de test |
+| 🔄 **RTS** | Metamorphic Testing | Validation oracle-free des sorties |
+
+*Encadrée par **Prof. Djam Kimbi Xaveria Youh** — Université de Yaoundé I*
+
+---
+
+## 🛠️ Stack Technique
+
+### ☕ Java & Backend
 <div align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
@@ -47,7 +66,7 @@ public class ModesteLorene extends Developer {
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white" />
 </div>
 
-###  Bases de Données
+### 🗄️ Bases de Données
 <div align="center">
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -55,7 +74,15 @@ public class ModesteLorene extends Developer {
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </div>
 
-###  Autres Technologies
+### 🧪 Testing & Recherche
+<div align="center">
+  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mockito-FF6B6B?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metamorphic_Testing-00D9FF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/PSO%2FBPSO-7B2FBE?style=for-the-badge&logoColor=white" />
+</div>
+
+### 🌐 Autres Technologies
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -65,7 +92,7 @@ public class ModesteLorene extends Developer {
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
 </div>
 
-###  Frontend
+### 🎨 Frontend
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -73,7 +100,7 @@ public class ModesteLorene extends Developer {
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 </div>
 
-###  Outils & DevOps
+### ⚙️ Outils & DevOps
 <div align="center">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -85,7 +112,7 @@ public class ModesteLorene extends Developer {
 
 ---
 
-##  Statistiques GitHub
+## 📊 Statistiques GitHub
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lorie-lorene&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
@@ -102,59 +129,58 @@ public class ModesteLorene extends Developer {
 
 ---
 
-##  Achievements & Certifications
+## 🏆 Achievements
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=lorie-lorene&theme=discord&no-frame=true&row=1&column=6" />
 </div>
 
+---
+
+## 💼 Projets Phares
+
 <div align="center">
 
-### 🎯 Certifications & Formations
+### 🔬 Recherche — Thèse Master
 
-| Certification | Statut | Technologie |
-|:--------------|:-------|:------------|
-| ☕ Oracle Java Certified | ✅ Obtenu | Java |
-| 🌱 Spring Boot Advanced | ✅ Obtenu | Spring Framework |
-| 🐍 Python Developer | ✅ Obtenu | Python |
-| 🗄️ MongoDB Professional | ✅ Obtenu | MongoDB |
-| 🚀 Spring Security Expert | 🔄 En cours | Spring Security |
-| 🐧 Linux System Admin | ✅ Obtenu | Linux |
+| Projet | Description | Stack |
+|:-------|:------------|:------|
+| **MetaBP-RTS** | Test de régression pour microservices (Belief Propagation + PSO + Metamorphic Testing) | Java · Spring Boot · Python |
+
+### 🛠️ Développement
+
+| Projet | Description | Stack |
+|:-------|:------------|:------|
+| **ENSF.wallet** | Application de gestion financière | Spring Boot · React · MongoDB |
+| **food-kg-v2** | Architecture microservices alimentaire | Spring Cloud · Docker |
+| **Real-time Analytics Dashboard** | Tableau de bord temps réel | Java · WebSocket · PostgreSQL |
+| **Authentication Service** | Service d'authentification sécurisé | Spring Security · JWT · Redis |
 
 </div>
 
 ---
 
-##  Projets Phares
+## 🎓 Formation & Parcours
 
 <div align="center">
 
-###  Projets Spring Boot
-
-[![Spring Microservices](https://img.shields.io/badge/Spring_Microservices-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://github.com/lorie-lorene/spring-microservices)
-[![E-Commerce API](https://img.shields.io/badge/E--Commerce_API-FF6B6B?style=for-the-badge&logo=java&logoColor=white)](https://github.com/lorie-lorene/ecommerce-api)
-
-###  Projets Analytics
-
-[![MongoDB Analytics](https://img.shields.io/badge/MongoDB_Analytics-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://github.com/lorie-lorene/mongodb-analytics)
-[![Data Dashboard](https://img.shields.io/badge/Data_Dashboard-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/lorie-lorene/data-dashboard)
+| Diplôme | Établissement | Statut |
+|:--------|:--------------|:-------|
+| 🎓 Master — Génie Logiciel & SI | Université de Yaoundé I | 🔄 En cours (soutenance à venir) |
+| 💻 Développement Full-Stack | Formations complémentaires | ✅ Acquis |
 
 </div>
-
-###  Projets en cours
-
-- **📱 ENSF.wallet** - Spring Boot + React + MongoDB
-- **🏥 food-kg-v2** - Microservices avec Spring Cloud
-- **📊 Real-time Analytics Dashboard** - Java + WebSocket + PostgreSQL
-- **🔐 Authentication Service** - Spring Security + JWT + Redis
 
 ---
 
-## 📊 Contribution Overview
+## 🌍 Objectifs Académiques 2025
 
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=lorie-lorene&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
-</div>
+```
+🎯 Prochaines étapes :
+   ├── Soutenance de la thèse MetaBP-RTS
+   ├── Publication de travaux de recherche (MUTATION / MET / ICST)
+   └── Candidature PhD — Luxembourg 🇱🇺 · France 🇫🇷 · Suisse 🇨🇭 · Allemagne 🇩🇪 · Chine 🇨🇳
+```
 
 ---
 
@@ -179,20 +205,12 @@ public class ModesteLorene extends Developer {
 
 ---
 
-## 📈 Activité récente
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
-
 <div align="center">
   
-### ☕ "Java is not just a language, it's a way of thinking" ☕
+### 🔬 *"Testing is not about finding bugs — it's about building confidence in the system."* 🔬
 
 <img src="https://komarev.com/ghpvc/?username=lorie-lorene&style=for-the-badge&color=brightgreen" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" />
 
 </div>
-```
