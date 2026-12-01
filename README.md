@@ -1,135 +1,47 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Salut+%F0%9F%91%8B+Je+suis+Modeste+Lor%C3%A8ne;Master+en+G%C3%A9nie+Logiciel+%7C+Universit%C3%A9+de+Yaound%C3%A9+I;Chercheuse+en+Test+Logiciel+%26+Microservices;Java+%7C+Spring+Boot+%7C+IA+appliqu%C3%A9e+au+test" alt="Typing Animation" />
-</div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="Coding Animation" />
-</div>
+# Bonjour, je suis Nikoum Modeste Lorène 👋
 
----
+### Étudiante en Master en génie logiciel et systèmes d’information · Université de Yaoundé I 🇨🇲
 
-## 🚀 À propos de moi
+**Recherche appliquée · Tests logiciels · Architectures microservices**
 
-```java
-public class ModesteLorene extends Researcher {
-    
-    private String nom        = "Nikoum Modeste Lorène";
-    private String role       = "Étudiante Master · Génie Logiciel & Systèmes d'Information";
-    private String universite = "Université de Yaoundé I 🇨🇲";
-    private String these      = "MetaBP-RTS : Test de régression boîte-noire pour microservices";
-    private String directrice = "Prof. Djam Kimbi Xaveria Youh";
-
-    private String[] approche = {
-        "Belief Propagation (analyse d'impact probabiliste)",
-        "PSO / BPSO (sélection de tests)",
-        "Metamorphic Testing (validation sans oracle)"
-    };
-
-    private String[] passion  = {"Software Testing", "Recherche", "Microservices", "Clean Code"};
-
-    @Override
-    public String getObjectif2025() {
-        return "Décrocher un PhD en test logiciel 🎯 — Luxembourg · France · Suisse · Allemagne · Chine";
-    }
-
-    @Override
-    public String getFunFact() {
-        return "Je conçois des algorithmes pour tester ce que les humains ne peuvent plus tester seuls ✨";
-    }
-}
-```
-
----
-
-## 🔬 Thèse de Master — MetaBP-RTS
-
-> **Approche hybride pour le test de régression boîte-noire dans les architectures microservices**
-
-| Composante | Technique | Rôle |
-|:-----------|:----------|:-----|
-| 📡 **MetaBP** | Belief Propagation | Analyse d'impact probabiliste entre services |
-| 🐝 **PSO / BPSO** | Particle Swarm Optimization | Sélection et priorisation des cas de test |
-| 🔄 **RTS** | Metamorphic Testing | Validation oracle-free des sorties |
-
-*Encadrée par **Prof. Djam Kimbi Xaveria Youh** — Université de Yaoundé I*
-
----
-
-## 🛠️ Stack Technique
-
-### ☕ Java & Backend
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white" />
-</div>
-
-### 🗄️ Bases de Données
-<div align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-</div>
-
-### 🧪 Testing & Recherche
-<div align="center">
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mockito-FF6B6B?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metamorphic_Testing-00D9FF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/PSO%2FBPSO-7B2FBE?style=for-the-badge&logoColor=white" />
-</div>
-
-### 🌐 Autres Technologies
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</div>
-
-### 🎨 Frontend
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</div>
-
-
-
-
-
-
----
-
-## 🤝 Connectons-nous !
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/MODESTE-LORENE-NIKOUM5113b8262)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lorie-lorene)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lorene.nikoum@facsciences-uy1.cm)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lorie-lorene)
+[LinkedIn](https://linkedin.com/in/MODESTE-LORENE-NIKOUM5113b8262) · [Email](mailto:lorene.nikoum@facsciences-uy1.cm) · [Telegram](https://t.me/lorie-lorene)
 
 </div>
 
 ---
 
-## 💭 Citation du jour
+## À propos
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
+Je m’intéresse à la qualité logicielle et à la façon de rendre les tests plus efficaces dans les systèmes distribués. Mon travail de mémoire porte sur **MetaBP-RTS**, une approche hybride de test de régression boîte noire pour les architectures microservices.
 
----
+Je souhaite poursuivre mes travaux en recherche, notamment dans le cadre d’un doctorat en génie logiciel.
 
-<div align="center">
-  
-### 🔬 *"Testing is not about finding bugs — it's about building confidence in the system."* 🔬
+## Recherche — MetaBP-RTS
 
-<img src="https://komarev.com/ghpvc/?username=lorie-lorene&style=for-the-badge&color=brightgreen" />
+| Composante | Technique | Objectif |
+|:--|:--|:--|
+| Analyse d’impact | Belief Propagation | Estimer les dépendances et l’impact des changements entre services |
+| Sélection des tests | PSO / BPSO | Prioriser les cas de test pertinents |
+| Validation | Metamorphic Testing | Évaluer les résultats lorsque l’oracle de test est difficile à obtenir |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" />
+*Mémoire encadré par la Prof. Djam Kimbi Xaveria Youh — Université de Yaoundé I.*
 
-</div>
+## Technologies
+
+**Backend :** Java · Spring Boot · Spring Security · Hibernate · Maven  
+**Bases de données :** PostgreSQL · MongoDB · MySQL · Redis  
+**Tests et recherche :** JUnit 5 · Mockito · Metamorphic Testing · PSO / BPSO  
+**Autres :** Python · JavaScript · HTML · CSS · Bootstrap · Tailwind CSS
+
+## Ce qui m’intéresse
+
+- Tests logiciels et assurance qualité
+- Tests de régression pour les microservices
+- Recherche en génie logiciel
+- Code lisible et maintenable
+
+## Contact
+
+Vous travaillez sur des sujets liés aux tests logiciels ou aux systèmes distribués ? [Écrivez-moi](mailto:lorene.nikoum@facsciences-uy1.cm) ou retrouvez-moi sur [LinkedIn](https://linkedin.com/in/MODESTE-LORENE-NIKOUM5113b8262).
